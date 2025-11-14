@@ -6,6 +6,9 @@ Event Hubs (Kafka endpoint) → Databricks (PySpark/Structured Streaming) → De
 Ingiere autorizaciones de tarjeta en tiempo (casi) real, limpia/enriquece, genera features de riesgo y publica un modelo estrella (Gold) con KPIs.
 
 ---
+<p align="center">
+  <img src="Workflow.jpg" width="700" alt="Architecture Diagram">
+</p>
 
 ## 🧭 Objetivos
 
